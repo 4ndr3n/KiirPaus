@@ -1,6 +1,6 @@
 # kiirpaus
 
-A new Flutter project.
+KiirPaus on lihtne õppimise taimer. Kasutaja valib õppimise aja (nt 25 min) ja pausi aja (nt 5 min), vajutab start ning äpp loendab alla. Kui õppimise aeg saab läbi, annab äpp märku ja vahetab automaatselt “pausirežiimi” peale. Peale pausi läheb tagasi õppimisele. Lisaks näitab äpp, mitu õppimissessiooni on täna tehtud.
 
 ## Getting Started
 
